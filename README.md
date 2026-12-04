@@ -10,16 +10,18 @@ Max 200 characters.
 
 ## The entry
 
-> I didn't die at 1%. I spent the other 99% playing your 4K video of a sleeping cat.
+> I saved my last 1% to type this apology. You're reading it.
 
-82 characters, one sentence. The joke is two-beat: denial ("I didn't die
-at 1%") + reveal (the other 99% went to a 4K video of a sleeping cat). The
-number 99% is the mechanism — the 1% is only what's left after the user
-burned the rest on trivia — and the payoff is the last word, "cat": one
-concrete noun that redefines the setup. The battery didn't die, it was
-spent on the lowest-energy content at the highest-energy format (4K vs
-sleeping). Laptop voice throughout ("I"), no charging-cable, save-your-work,
-or update gag.
+59 characters, one line, two sentences. The joke is self-referential: the
+laptop reserved its last 1% to type this very apology, and the reader is
+reading it — the excuse IS the drain. No denial of the premise (it is dying
+at 1%, on purpose, for this); the last word, "it", points back at the text
+itself, so the final beat redefines the setup instead of ending on a funny
+noun. Laptop voice throughout ("I"), no charging-cable, save-your-work, or
+update gag. v2, revised from v1 ("I didn't die at 1%. I spent the other 99%
+playing your 4K video of a sleeping cat.") after mock-judge SKIP 17/25:
+v1's payoff "cat" was a swappable noun and its denial fought the brief's
+own premise.
 
 ## Run
 
